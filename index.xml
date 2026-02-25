@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+
+<users>
+    <user>
+        <id>1</id>
+        <name>Jeeth</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>jeeth@gmail.com</email>
+    </user>
+
+    <user>
+        <id>2</id>
+        <name>Jadal</name>
+        <role>Faculty</role>
+        <department>ECE</department>
+        <email>jadal@gmail.com</email>
+    </user>
+
+    <user>
+        <id>3</id>
+        <name>Sejal</name>
+        <role>Student</role>
+        <department>EEE</department>
+        <email>sejal@gmail.com</email>
+    </user>
+
+    <user>
+        <id>4</id>
+        <name>James</name>
+        <role>Faculty</role>
+        <department>CSE</department>
+        <email>james@gmail.com</email>
+    </user>
+
+    <user>
+        <id>5</id>
+        <name>Akaay</name>
+        <role>Student</role>
+        <department>MECH</department>
+        <email>akaay@gmail.com</email>
+    </user>
+
+    <user>
+        <id>6</id>
+        <name>Kiara</name>
+        <role>Student</role>
+        <department>CIVIL</department>
+        <email>klinkaara@gmail.com</email>
+    </user>
+
+    <user>
+        <id>7</id>
+        <name>Tejaswanth</name>
+        <role>Faculty</role>
+        <department>IT</department>
+        <email>tejaswanth@gmail.com</email>
+    </user>
+
+    <user>
+        <id>8</id>
+        <name>Makarandh</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>makarandh@gmail.com</email>
+    </user>
+
+    <user>
+        <id>9</id>
+        <name>Gnanendra</name>
+        <role>Faculty</role>
+        <department>ECE</department>
+        <email>gnanendra@gmail.com</email>
+    </user>
+
+    <user>
+        <id>10</id>
+        <name>Bharath</name>
+        <role>Student</role>
+        <department>IT</department>
+        <email>bharath@gmail.com</email>
+    </user>
+</users>
